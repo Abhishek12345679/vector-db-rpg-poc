@@ -1,8 +1,25 @@
+"use client";
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start"></main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center"></footer>
+    <div className="flex flex-col p-10">
+      <h1 className="text-3xl font-sans">PDF to Response POC</h1>
+      <br />
+      <input
+        type="file"
+        className="w-2xl bg-gray-100 text-black p-2"
+        onChange={() => {}}
+      />
+      <input
+        type="text"
+        className="p-2 bg-white h-20 text-black mt-10 w-2xl align"
+        onChange={() => {}}
+        placeholder="Enter your Query"
+      />
+      <input
+        type="submit"
+        className="w-[120px] mt-10 bg-gray-600 h-[40px] rounded-[8px]"
+        onSubmit={() => {}}
+      />
     </div>
   );
 }
